@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#086df5">
+  <title>THE DESIGN ABOUT LEO HSU</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="welcome-state">
+  <section class="welcome" id="welcome" aria-label="Welcome">
+    <div class="welcome-top">THE DESIGN ABOUT LEO HSU</div>
+    <div class="digital-lines lines-left"><i></i><i></i><i></i></div>
+    <div class="digital-lines lines-right"><i></i><i></i><i></i></div>
+    <span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span>
+    <span class="orbit-dot dot-c"></span><span class="orbit-dot dot-d"></span>
+    <span class="orbit-dot dot-e"></span><span class="orbit-dot dot-f"></span>
+    <div class="welcome-content">
+      <h1>WELCOME TO<br>MY PROFOLIO</h1>
+      <button class="next-button" id="nextButton" type="button">NEXT</button>
+    </div>
+  </section>
+
+  <header class="site-header" id="siteHeader" aria-label="Main navigation">
+    <a href="#welcome" class="nav-home" data-action="home">HOME</a>
+    <nav class="main-nav">
+      <a href="#about" data-scroll="about">ABOUT</a>
+      <div class="nav-dropdown">
+        <button type="button" id="worksMenuButton" aria-expanded="false">WORKS</button>
+        <div class="dropdown-menu" id="worksDropdown"></div>
+      </div>
+      <a href="#contact" data-scroll="contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="mainContent" class="main-content">
+    <section class="about-section section-pad" id="about">
+      <div class="about-title reveal">ABOUT LEO</div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p class="traits">extroverted <span>×</span> athleisure <span>×</span> creative</p>
+          <p class="about-description" id="aboutText"></p>
+        </div>
+        <div class="portrait-frame reveal"><img src="assets/photos/portrait.png" alt="個人照片"></div>
+      </div>
+    </section>
+
+    <section class="design-section section-pad" id="myDesign">
+      <h2 class="section-title reveal">MY DESIGN</h2>
+      <div class="category-controls reveal">
+        <button type="button" id="categoryPrev" aria-label="向左滑動">‹</button>
+        <div class="category-track" id="categoryTrack" aria-label="設計分類"></div>
+        <button type="button" id="categoryNext" aria-label="向右滑動">›</button>
+      </div>
+    </section>
+
+    <section class="projects-section section-pad" id="projects">
+      <div class="projects-heading reveal"><h2 id="projectHeading"></h2></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <footer class="contact-section section-pad reveal" id="contact">
+      <div class="contact-label">CONTACT:</div>
+      <a class="contact-phone" id="phoneLink" href="tel:0979765576">TEL:0979765576</a>
+      <a class="contact-email" id="emailLink" href="mailto:leo20051014@gmail.com">EMAIL:leo20051014@gmail.com</a>
+      <button class="back-to-top" id="backToTop" type="button">BACK TO TOP <span aria-hidden="true">↑</span></button>
+    </footer>
+  </main>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" type="button" aria-label="關閉">×</button>
+    <div class="modal-inner">
+      <div class="modal-image-wrap">
+        <button class="modal-arrow modal-prev" id="modalPrev" type="button" aria-label="上一張">‹</button>
+        <img id="modalImage" src="" alt="">
+        <button class="modal-arrow modal-next" id="modalNext" type="button" aria-label="下一張">›</button>
+        <div class="modal-count" id="modalCount"></div>
+      </div>
+      <div class="modal-copy">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+      </div>
+    </div>
+  </div>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
